@@ -41,5 +41,4 @@ The Healthcare Management System UI is designed to help:
 
 ---
 
-## 📁 Folder Structure
 
